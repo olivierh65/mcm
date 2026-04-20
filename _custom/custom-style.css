@@ -33,6 +33,18 @@ Steps to customize your theme:
 /******* THEMER STYLE *******/
 /* Put here your custom CSS */
 /****************************/
+/* centre le nom du club */
+.block-system-branding-block .block-content {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+#name-and-slogan {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
 
 /*
 #top_bg, .themed-block {
