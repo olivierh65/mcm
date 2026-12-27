@@ -2,6 +2,8 @@
 global:
   js:
     js/mcm.js: {}
+  dependencies:
+    - core/drupal
   css:
     base:
       css/base/elements.css: {}
